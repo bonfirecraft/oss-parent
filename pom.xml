@@ -12,7 +12,7 @@
 
     <name>${project.groupId}:${project.artifactId}</name>
     <description>Parent POM for open source libraries by Bonfire Team</description>
-    <url>https://github.com/BonfireTrunk/oss-parent</url>
+    <url>https://github.com/bonfirecraft/oss-parent</url>
 
     <licenses>
         <license>
@@ -27,14 +27,14 @@
             <name>Bonfire Team</name>
             <email>oss@bonfire.today</email>
             <organization>Bonfire</organization>
-            <organizationUrl>https://github.com/BonfireTrunk</organizationUrl>
+            <organizationUrl>https://github.com/bonfirecraft</organizationUrl>
         </developer>
     </developers>
 
     <scm>
-        <connection>scm:git:git://github.com/BonfireTrunk/oss-parent.git</connection>
-        <developerConnection>scm:git:ssh://github.com/BonfireTrunk/oss-parent.git</developerConnection>
-        <url>https://github.com/BonfireTrunk/oss-parent</url>
+        <connection>scm:git:git://github.com/bonfirecraft/oss-parent.git</connection>
+        <developerConnection>scm:git:ssh://github.com/bonfirecraft/oss-parent.git</developerConnection>
+        <url>https://github.com/bonfirecraft/oss-parent</url>
         <tag>HEAD</tag>
     </scm>
 
