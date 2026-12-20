@@ -60,4 +60,4 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [2.0.0] - 2026-10-28
 
-First release of the 2.x line. The [README](https://github.com/BonfireTrunk/oss-parent/blob/prime/README.md) lists what a child inherits.
+First release of the 2.x line. The [README](https://github.com/bonfirecraft/oss-parent/blob/prime/README.md) lists what a child inherits.

@@ -37,7 +37,7 @@ Declare these without a version in the child to use them:
 
 ## Contributing
 
-Follow the [contributing guide](https://github.com/BonfireTrunk/.github/blob/prime/CONTRIBUTING.md). What is specific to this repository:
+Follow the [contributing guide](https://github.com/bonfirecraft/.github/blob/prime/CONTRIBUTING.md). What is specific to this repository:
 
 - **Build.** Needs Java 21 or newer. The Maven Wrapper downloads the pinned Maven version, so no local Maven install is needed:
   ```bash
